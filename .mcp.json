@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-google-maps-place-photos": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-maps-place-photos"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
