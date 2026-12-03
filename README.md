@@ -1,6 +1,6 @@
 # Google Maps Place Photos MCP Server
 
-[![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-google-maps-place-photos)](https://www.npmjs.com/package/@mambalabsdev/mcp-google-maps-place-photos) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-google-maps-place-photos)](https://github.com/mambalabsdev/mcp-google-maps-place-photos/blob/main/LICENSE)
+[![MCP Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0%2Fservers%3Fsearch%3Dcom.mambabuilt%252Fmcp-google-maps-place-photos%26limit%3D1&query=%24.servers%5B0%5D._meta%5B%22io.modelcontextprotocol.registry%2Fofficial%22%5D.status&label=mcp%20registry&color=blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.mambabuilt/mcp-google-maps-place-photos&limit=1) [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-google-maps-place-photos)](https://www.npmjs.com/package/@mambalabsdev/mcp-google-maps-place-photos) [![npm downloads](https://img.shields.io/npm/dm/@mambalabsdev/mcp-google-maps-place-photos)](https://www.npmjs.com/package/@mambalabsdev/mcp-google-maps-place-photos) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-google-maps-place-photos)](https://github.com/mambalabsdev/mcp-google-maps-place-photos/blob/main/LICENSE)
 
 An MCP server for the Mamba Labs Google Maps Place Photos actor on Apify. Google Maps place photos with author credits, through the official Places API on your own key.
 
