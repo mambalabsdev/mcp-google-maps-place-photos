@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-google-maps-place-photos",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify.",
   "type": "module",
   "bin": {
