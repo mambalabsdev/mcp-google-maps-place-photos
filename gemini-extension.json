@@ -1,0 +1,25 @@
+{
+  "name": "mcp-google-maps-place-photos",
+  "version": "1.0.3",
+  "description": "MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify.",
+  "mcpServers": {
+    "mcp-google-maps-place-photos": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-maps-place-photos"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
