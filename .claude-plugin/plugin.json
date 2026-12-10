@@ -1,0 +1,48 @@
+{
+  "name": "mamba-google-maps-place-photos",
+  "displayName": "Google Maps Place Photos",
+  "version": "1.0.3",
+  "description": "MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-maps-place-photos",
+  "repository": "https://github.com/mambalabsdev/mcp-google-maps-place-photos",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google maps photos",
+    "place photos",
+    "google places api",
+    "business photos",
+    "google maps images",
+    "local business"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/google-maps-place-photos",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-google-maps-place-photos/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-google-maps-place-photos": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-maps-place-photos@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
