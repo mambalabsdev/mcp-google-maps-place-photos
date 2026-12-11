@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Google Maps Place Photos actor on Apify. Google
 
 ## What it does
 
-Give Google Maps places as place IDs, Google Maps URLs, or a business name and city, and your own Google Maps Platform API key. The actor looks each place up with the official Places API (New), takes up to 10 of its photos, and asks Google for a fresh image URL for each at your chosen width. One row per photo carries the URL, the original size, the rank, the author's name and profile link for the attribution Google requires, and the place's name, address, and Google Maps link.
+Give Google Maps places as place IDs, Google Maps URLs, or a business name and city, and your own Google Maps Platform API key. The actor looks each place up with the official Places API (New), takes up to 10 of its photos, and asks Google for a fresh image URL for each at your chosen width. One row per photo carries the URL, the original size, the rank, the author's name and profile link for the attribution Google requires, and the place's name, address, and Google Maps link. Each photo row is also tagged with its orientation, aspect ratio, and whether the business posted it itself.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

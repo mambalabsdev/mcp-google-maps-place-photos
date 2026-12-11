@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Google Maps place photos on your own Google API key",
     description:
-      "Give Google Maps places (place IDs, Google Maps URLs, or a business name and city) and your own Google Maps Platform API key with Places API (New) enabled. Returns one row per photo, up to 10 per place: a fresh short lived image URL at the width you choose, the original width and height, the photo's rank, and the author's name and profile link for attribution, plus the place's name, address, and Google Maps link. Pay per event on Apify: 0.0015 USD per photo row; Google bills your key for its own calls.",
+      "Give Google Maps places (place IDs, Google Maps URLs, or a business name and city) and your own Google Maps Platform API key with Places API (New) enabled. Returns one row per photo, up to 10 per place: a fresh short lived image URL at the width you choose, the original width and height, the photo's rank, and the author's name and profile link for attribution, plus the place's name, address, and Google Maps link, and each photo's orientation, aspect ratio, and whether the business posted it (is_owner_photo). Pay per event on Apify: 0.0015 USD per photo row; Google bills your key for its own calls.",
     annotations: {
       title: "Google Maps place photos on your own Google API key",
       readOnlyHint: true,
