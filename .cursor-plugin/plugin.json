@@ -1,7 +1,7 @@
 {
   "name": "mcp-google-maps-place-photos",
   "displayName": "Google Maps Place Photos",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
